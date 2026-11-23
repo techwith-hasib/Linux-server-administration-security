@@ -1,0 +1,19 @@
+# Sensitive files
+.env
+*.key
+*.pem
+id_rsa
+id_ed25519
+
+# Backup files
+*.bak
+*.old
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
